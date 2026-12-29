@@ -2,7 +2,7 @@
 
 ## 1. 总体结构
 
-采用 Monorepo 管理公共模块和三款独立游戏。公共模块只提供通用能力，具体游戏保持独立入口、配置、资源和构建产物。
+采用 Monorepo 管理公共模块和三款独立游戏。公共模块只提供通用能力，具体游戏保持独立入口、独立 AppID、配置、资源和构建产物。AppID 映射以 [APP_IDS.md](APP_IDS.md) 为唯一登记来源。
 
 建议目录：
 
@@ -20,8 +20,8 @@ douyin-xiaochengxu/
 │   ├── storage/
 │   └── platform/
 ├── games/
-│   ├── crispy-new-year/
-│   ├── merge-new-year/
+│   ├── crispy-squeeze/
+│   ├── new-year-merge/
 │   └── spring-cleaning/
 ├── tools/
 ├── tests/
